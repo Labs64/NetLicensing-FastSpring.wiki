@@ -1,0 +1,1 @@
+This easy-to-follow tutorial will help you integrate [Labs64 NetLicensing](http://netlicensing.io) with FastSpring and covers license generation, email & web notifications for both one-time and subscription products.
