@@ -1,1 +1,1 @@
-http://netlicensing.io
+[Labs64 NetLicensing](http://netlicensing.io) - Innovative License Management Solution
