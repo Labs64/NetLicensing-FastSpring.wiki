@@ -15,15 +15,29 @@ Select _Script Type_ - PHP and click on _Create_
 ![Figure p04](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p04-generate-license-php-02.png)
 
 #### 5. Script source code
+Insert [netlicensing-license-generator.php](https://github.com/Labs64/NetLicensing-FastSpring/blob/master/netlicensing-license-generator.php) script in _Script Source Code (PHP)_ box and customize following properties:
+- **productType**           - FastSpring product type; e.g. one-time or subscription
+- **productNumber**         - NetLicensing product number
+- **licenseTemplateNumber** - NetLicensing license template number
+- **nlicUsername**          - NetLicensing username
+- **nlicPassword**          - NetLicensing password
 ![Figure p05](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p05-generate-license-php-03.png)
 
-#### 6. Save Fulfillment Action
+#### 6. Setup eMail/Web notification
+Select _Send Email / Show Web Notification_ and click _Next_.
 ![Figure p06](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p06-add-fulfillment-notification.png)
 
-#### 7. ...
+#### 7. Define Email contents
+Provide _Email (Text)_ and _Email (HTML)_ content using [Common Email / Web Template Variables](https://support.fastspring.com/hc/en-us/articles/207439106-Common-Email-Web-Template-Variables).
+
+e.g.
+
+    Licensee Number: #{orderItem.fulfillment.license.licenses[0]}
+
 ![Figure p07](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p07-add-fulfillment-email.png)
 
-#### 8. ...
+#### 8. Define Web contents
+Provide _Web Title_ and _Web Contents_ which will be displayed on order completion page. Refer to [Common Email / Web Template Variables](https://support.fastspring.com/hc/en-us/articles/207439106-Common-Email-Web-Template-Variables) for the variables list.
 ![Figure p08](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p08-add-fulfillment-web.png)
 
 #### 9. ...
