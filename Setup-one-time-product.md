@@ -40,5 +40,6 @@ e.g.
 Provide _Web Title_ and _Web Contents_ which will be displayed on order completion page. Refer to [Common Email / Web Template Variables](https://support.fastspring.com/hc/en-us/articles/207439106-Common-Email-Web-Template-Variables) for the variables list.
 ![Figure p08](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p08-add-fulfillment-web.png)
 
-#### 9. ...
+#### 9. Verify NetLicensing / FastSpring integration
+After order completion, NetLicensing _Licensee_ will be created along with the acquired _Licenses_.
 ![Figure p09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p09-shop-order-confirmation.png)
