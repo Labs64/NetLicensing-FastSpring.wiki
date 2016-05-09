@@ -41,5 +41,17 @@ Provide _Web Title_ and _Web Contents_ which will be displayed on order completi
 ![Figure p08](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p08-add-fulfillment-web.png)
 
 #### 9. Verify NetLicensing / FastSpring integration
-After order completion, NetLicensing _Licensee_ will be created along with the acquired _Licenses_.
+After order completion, NetLicensing _Licensee_ (Licensee Number will be displayed on the order confirmation page) will be created along with the acquired _Licenses_.
 ![Figure p09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p09-shop-order-confirmation.png)
+
+
+#### 10. Verify created licensee
+Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
+
+**Tip:** for your convenience you can filter licensees list by product number.
+
+![Figure p10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n04-licensees-list.png)
+
+#### 11. Verify created license template
+Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_.
+![Figure p11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n05-licenses-list.png)
