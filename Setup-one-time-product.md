@@ -48,10 +48,10 @@ After order completion, NetLicensing _Licensee_ (Licensee Number will be display
 #### 10. Verify created licensee
 Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
 
-**Tip:** for your convenience you can filter licensees list by product number.
+**Tip:** for your convenience you can filter licensees list by product number using _Filter By_ functionality.
 
 ![Figure p10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n04-licensees-list.png)
 
 #### 11. Verify created license template
-Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_.
+Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
 ![Figure p11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n05-licenses-list.png)
