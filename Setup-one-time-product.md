@@ -1,9 +1,9 @@
-#### 1. Create FastSpring product
+#### 1. Create new or select an existing one FastSpring product
 Go to _SpringBoard Store Home » Products and Pages_ and select _Create Product_.
 ![Figure n01](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p01-create-product.png)
 
 #### 2. Product fulfillment action setup
-Click to _Add_ a Fulfillment Action.
+Click to _Add_ link next to the _"Fulfillment Actions"_.
 ![Figure p02](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p02-add-fulfillment.png)
 
 #### 3. Choose fulfillment action
@@ -15,7 +15,7 @@ Select _Script Type_ - PHP and click on _Create_
 ![Figure p04](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p04-generate-license-php-02.png)
 
 #### 5. Script source code
-Insert [netlicensing-license-generator.php](https://github.com/Labs64/NetLicensing-FastSpring/blob/master/netlicensing-license-generator.php) script in _Script Source Code (PHP)_ box and customize following properties:
+Insert [netlicensing-license-generator.php](https://github.com/Labs64/NetLicensing-FastSpring/blob/master/netlicensing-license-generator.php) script into the _Script Source Code (PHP)_ textbox and customize following variables:
 - **productType**           - FastSpring product type; e.g. one-time or subscription
 - **productNumber**         - NetLicensing product number
 - **licenseTemplateNumber** - NetLicensing license template number
@@ -40,10 +40,9 @@ e.g.
 Provide _Web Title_ and _Web Contents_ which will be displayed on order completion page. Refer to [Common Email / Web Template Variables](https://support.fastspring.com/hc/en-us/articles/207439106-Common-Email-Web-Template-Variables) for the variables list.
 ![Figure p08](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p08-add-fulfillment-web.png)
 
-#### 9. Verify NetLicensing / FastSpring integration
-After order completion, NetLicensing _Licensee_ (Licensee Number will be displayed on the order confirmation page) will be created along with the acquired _Licenses_.
+#### 9. Test FastSpring order process
+After order completion, NetLicensing _Licensee_ will be created along with the acquired _Licenses_. Licensee Number will be displayed on the order confirmation page.
 ![Figure p09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p09-shop-order-confirmation.png)
-
 
 #### 10. Verify created licensee
 Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
