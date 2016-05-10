@@ -2,8 +2,8 @@ To access the NetLicensing Management Console you will need a NetLicensing vendo
 
 After you've logged in to NetLicensing Management Console you'll need to create a _Product_, _Product Module_ and _License Template(-s)_. _Demo Data_ setup wizard is strongly recommended for the first-time users.
 
-#### 1. Create demo _"Multi-Feature"_ product
-Go to _Settings » Demo Data_, select licensing model _["Multi-Feature"](http://netlicensing.io/licensing-models/)_ and click _Create_. Demo entities _Product_, _Product Module_, _License Template_ and _Licensee_ will be created.
+#### 1. Create demo product
+Go to _Settings » Demo Data_, select _[licensing model](http://netlicensing.io/licensing-models/)_, provide fixed part and click _Create_. Demo entities _Product_, _Product Module_, _License Template_ and _Licensee_ will be created.
 ![Figure n01](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n01-create-demo-product-multi-feature.png)
 
 #### 2. Verify created product
