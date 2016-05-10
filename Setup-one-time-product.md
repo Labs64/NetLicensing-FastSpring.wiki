@@ -1,6 +1,6 @@
 #### 1. Create new or select an existing one FastSpring product
 Go to _SpringBoard Store Home » Products and Pages_ and select _Create Product_.
-![Figure n01](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p01-create-product.png)
+![Figure p01](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p01-create-product.png)
 
 #### 2. Product fulfillment action setup
 Click to _Add_ link next to the _"Fulfillment Actions"_.
