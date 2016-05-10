@@ -51,6 +51,6 @@ Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
 
 ![Figure p10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n04-licensees-list.png)
 
-#### 11. Verify created license template
+#### 11. Verify created license
 Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
 ![Figure p11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n05-licenses-list.png)
