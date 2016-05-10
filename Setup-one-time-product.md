@@ -1,3 +1,5 @@
+**Please note:** you will need a fully configured NetLicensing product. Please refer to [[NetLicensing setup|NetLicensing-setup]] section.
+
 #### 1. Create new or select an existing one FastSpring product
 Go to _SpringBoard Store Home » Products and Pages_ and select _Create Product_.
 ![Figure p01](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p01-create-product.png)
