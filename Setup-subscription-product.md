@@ -76,15 +76,21 @@ Define _Environment Tag_ as `licensee_number`.
 
 #### 9. Test FastSpring order process
 After order completion, NetLicensing _Licensee_ will be created along with the acquired _Licenses_. Licensee Number will be displayed on the order confirmation page.
-![Figure s09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p09-shop-order-confirmation.png)
+![Figure s17](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s17-store-testing-tag.png)
+![Figure s18](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s18-store-testing-cart.png)
+![Figure s19](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s19-store-testing-ordernow.png)
+![Figure s20](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s20-netlicensing-licensee-number.png)
+![Figure s21](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s21-store-testing-complete-order.png)
+![Figure s22](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s22-store-testing-order-confirmation.png)
 
 #### 10. Verify created licensee
 Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
 
 **Tip:** for your convenience you can filter licensees list by product number using _Filter By_ functionality.
 
-![Figure s10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n04-licensees-list.png)
 
 #### 11. Verify created license
 Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
-![Figure s11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n05-licenses-list.png)
+![Figure s23](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s23-netlicensing-license-create.png)
+![Figure s24](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s24-netlicensing-license-detail.png)
+![Figure s25](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s25-netlicensing-licensee-validation.png)
