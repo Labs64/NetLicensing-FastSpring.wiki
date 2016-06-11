@@ -42,17 +42,27 @@ e.g.
 Provide _Web Title_ and _Web Contents_ which will be displayed on order completion page. Refer to [Common Email / Web Template Variables](https://support.fastspring.com/hc/en-us/articles/207439106-Common-Email-Web-Template-Variables) for the variables list.
 ![Figure s08](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p08-add-fulfillment-web.png)
 
+#### 9. Add Custom Field
+![Figure s09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s09-add-custom-fields.png)
+
+... define name of the custom field as `custom_referrer`
+![Figure s10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s10-add-custom-referrer.png)
+
+... enter a public display name and click on _'Add Field'_ to define _'Active Form Fields'_
+![Figure s11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s11-add-custom-referrer-display.png)
+
+... define name as `custom_referrer` and enter _Question Text_
+![Figure s12](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s12-add-custom-referrer-question.png)
+
+... save custom field
+![Figure s13](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s13-add-custom-referrer-save.png)
+
 ***
 
 > WORK-IN-PROGRESS
 
 ***
 
-![Figure s09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s09-add-custom-fields.png)
-![Figure s10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s10-add-custom-referrer.png)
-![Figure s11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s11-add-custom-referrer-display.png)
-![Figure s12](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s12-add-custom-referrer-question.png)
-![Figure s13](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s13-add-custom-referrer-save.png)
 ![Figure s14](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s14-add-custom-referrer-condition.png)
 ![Figure s15](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s15-add-custom-referrer-condition-env.png)
 ![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s16-add-custom-referrer-condition-env-tag.png)
