@@ -5,7 +5,7 @@ Go to _SpringBoard Store Home » Products and Pages_ and select _Create Product_
 ![Figure s01](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s01-create-product.png)
 
 #### 2. Product fulfillment action setup
-Click to _Add_ link next to the _"Fulfillment Actions"_.
+Click to _Add_ link in the _Fulfillment Actions_ section.
 ![Figure s02](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s02-add-fulfillment.png)
 
 #### 3. Choose fulfillment action
@@ -26,7 +26,7 @@ Insert [netlicensing-license-generator.php](https://github.com/Labs64/NetLicensi
 ![Figure s05](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s05-generate-license-php-03.png)
 
 #### 6. Setup eMail/Web notification
-Select _Send Email / Show Web Notification_ and click _Next_.
+Select _Send Email » Show Web Notification_ and click _Next_.
 ![Figure s06](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s06-add-fulfillment-notification.png)
 
 #### 7. Define Email contents
@@ -45,27 +45,27 @@ Provide _Web Title_ and _Web Contents_ which will be displayed on order completi
 #### 9. Add Custom Field
 ![Figure s09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s09-add-custom-fields.png)
 
-... define name of the custom field as `custom_referrer`
+... define name of the custom field as `custom_referrer`.
 ![Figure s10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s10-add-custom-referrer.png)
 
-... enter a public display name and click on _'Add Field'_ to define _'Active Form Fields'_
+... enter a public display name and click on _Add Field_ to define _Active Form Fields_.
 ![Figure s11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s11-add-custom-referrer-display.png)
 
-... define name as `custom_referrer` and enter _Question Text_
+... define name as `custom_referrer` and enter _Question Text_.
 ![Figure s12](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s12-add-custom-referrer-question.png)
 
-... save custom field
+... save custom field.
 ![Figure s13](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s13-add-custom-referrer-save.png)
 
 #### 10. Add Custom Field Condition
 
-Click on _'Edit'_ in _'Conditions'_ section to add new condition to the custom field
+Click on _Edit_ in _Conditions_ section to add new condition to the custom field.
 ![Figure s14](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s14-add-custom-referrer-condition.png)
 
-Select _'Order Environment Condition'_ option and click on _'Next'_
+Select _Order Environment Condition_ option and click on _'Next'_.
 ![Figure s15](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s15-add-custom-referrer-condition-env.png)
 
-Define _'Environment Tag'_ as `licensee_number`
+Define _Environment Tag_ as `licensee_number`.
 ![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s16-add-custom-referrer-condition-env-tag.png)
 
 ***
