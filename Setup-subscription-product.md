@@ -42,7 +42,22 @@ e.g.
 Provide _Web Title_ and _Web Contents_ which will be displayed on order completion page. Refer to [Common Email / Web Template Variables](https://support.fastspring.com/hc/en-us/articles/207439106-Common-Email-Web-Template-Variables) for the variables list.
 ![Figure s08](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p08-add-fulfillment-web.png)
 
+***
+
 > WORK-IN-PROGRESS
+
+***
+
+![Figure s09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s09-add-custom-fields.png)
+![Figure s10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s10-add-custom-referrer.png)
+![Figure s11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s11-add-custom-referrer-display.png)
+![Figure s12](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s12-add-custom-referrer-question.png)
+![Figure s13](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s13-add-custom-referrer-save.png)
+![Figure s14](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s14-add-custom-referrer-condition.png)
+![Figure s15](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s15-add-custom-referrer-condition-env.png)
+![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s16-add-custom-referrer-condition-env-tag.png)
+
+***
 
 #### 9. Test FastSpring order process
 After order completion, NetLicensing _Licensee_ will be created along with the acquired _Licenses_. Licensee Number will be displayed on the order confirmation page.
@@ -62,16 +77,11 @@ Go to _Manage » Licenses_ and filter all created licenses by Licenses Number us
 ***
 
 #### 12. Return to home screen, choose "Custom Fields" and add a new one
-![Figure s12](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s07.png)
 
 #### 13. Name the new field "custom_referrer", click "Next"
-![Figure s13](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s08.png)
 
 #### 14. Set "Display name" and add new "Active Form Field"
-![Figure s14](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s09.png)
 
 #### 15. Fill the next form as in the screenshot and save the new field and the form design
-![Figure s15](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s10.png)
 
 #### 16. Edit "Conditions", set to "Order Environment Condition", set "Applies When" -> "Environment Tag Exists" to "licensee_number"
-![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s11.png)
