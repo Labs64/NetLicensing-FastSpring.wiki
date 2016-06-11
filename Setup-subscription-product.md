@@ -57,15 +57,20 @@ Provide _Web Title_ and _Web Contents_ which will be displayed on order completi
 ... save custom field
 ![Figure s13](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s13-add-custom-referrer-save.png)
 
+#### 10. Add Custom Field Condition
+
+Click on _'Edit'_ in _'Conditions'_ section to add new condition to the custom field
+![Figure s14](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s14-add-custom-referrer-condition.png)
+
+Select _'Order Environment Condition'_ option and click on _'Next'_
+![Figure s15](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s15-add-custom-referrer-condition-env.png)
+
+Define _'Environment Tag'_ as `licensee_number`
+![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s16-add-custom-referrer-condition-env-tag.png)
+
 ***
 
 > WORK-IN-PROGRESS
-
-***
-
-![Figure s14](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s14-add-custom-referrer-condition.png)
-![Figure s15](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s15-add-custom-referrer-condition-env.png)
-![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s16-add-custom-referrer-condition-env-tag.png)
 
 ***
 
@@ -83,15 +88,3 @@ Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
 #### 11. Verify created license
 Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
 ![Figure s11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n05-licenses-list.png)
-
-***
-
-#### 12. Return to home screen, choose "Custom Fields" and add a new one
-
-#### 13. Name the new field "custom_referrer", click "Next"
-
-#### 14. Set "Display name" and add new "Active Form Field"
-
-#### 15. Fill the next form as in the screenshot and save the new field and the form design
-
-#### 16. Edit "Conditions", set to "Order Environment Condition", set "Applies When" -> "Environment Tag Exists" to "licensee_number"
