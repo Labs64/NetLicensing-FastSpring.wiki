@@ -87,20 +87,16 @@ Enter _Licensee Number_ in defined field and click on _Complete Order_.
 _Order Confirmation_ view will confirm successfully acquisition.
 ![Figure s22](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s22-store-testing-order-confirmation.png)
 
-***
+#### 12. Verify created license
+After order completion, acquired _License_ will be created.
+Go to _Manage » Licenses_ and locate created _License_ by _Licensee Number_.
 
-> WORK-IN-PROGRESS
+**Tip:** for your convenience you can filter licenses list by _Licensee_ using _Filter By_ functionality.
 
-***
-
-#### 12. Verify created licensee
-Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
-
-**Tip:** for your convenience you can filter licensees list by product number using _Filter By_ functionality.
-
-
-#### 13. Verify created license
-Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
 ![Figure s23](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s23-netlicensing-license-create.png)
+
+Open _License_ details. _FastSpringSubscriptionReference_ and _FastSpringProduct_ are defined as a reference to FastSping order.
 ![Figure s24](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s24-netlicensing-license-detail.png)
+
+Verify validation response using [NetLicensing API](https://www.labs64.de/confluence/x/pwCo).
 ![Figure s25](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s25-netlicensing-licensee-validation.png)
