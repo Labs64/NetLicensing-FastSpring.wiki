@@ -68,28 +68,38 @@ Select _Order Environment Condition_ option and click on _'Next'_.
 Define _Environment Tag_ as `licensee_number`.
 ![Figure s16](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s16-add-custom-referrer-condition-env-tag.png)
 
+#### 11. Test FastSpring ordering process
+Proceed to _Store Testing_ console and enter `licensee_number` as a tag. Open _Cart_.
+![Figure s17](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s17-store-testing-tag.png)
+
+... click on _Add to Order_.
+![Figure s18](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s18-store-testing-cart.png)
+
+... click on _Order Now_.
+![Figure s19](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s19-store-testing-ordernow.png)
+
+Select _Licensee Number_ from _Operate » Licensees_ view.
+![Figure s20](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s20-netlicensing-licensee-number.png)
+
+Enter _Licensee Number_ in defined field and click on _Complete Order_.
+![Figure s21](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s21-store-testing-complete-order.png)
+
+_Order Confirmation_ view will confirm successfully acquisition.
+![Figure s22](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s22-store-testing-order-confirmation.png)
+
 ***
 
 > WORK-IN-PROGRESS
 
 ***
 
-#### 9. Test FastSpring order process
-After order completion, NetLicensing _Licensee_ will be created along with the acquired _Licenses_. Licensee Number will be displayed on the order confirmation page.
-![Figure s17](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s17-store-testing-tag.png)
-![Figure s18](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s18-store-testing-cart.png)
-![Figure s19](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s19-store-testing-ordernow.png)
-![Figure s20](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s20-netlicensing-licensee-number.png)
-![Figure s21](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s21-store-testing-complete-order.png)
-![Figure s22](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s22-store-testing-order-confirmation.png)
-
-#### 10. Verify created licensee
+#### 12. Verify created licensee
 Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
 
 **Tip:** for your convenience you can filter licensees list by product number using _Filter By_ functionality.
 
 
-#### 11. Verify created license
+#### 13. Verify created license
 Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
 ![Figure s23](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s23-netlicensing-license-create.png)
 ![Figure s24](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/s24-netlicensing-license-detail.png)
