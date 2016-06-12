@@ -47,12 +47,15 @@ After order completion, NetLicensing _Licensee_ will be created along with the a
 ![Figure p09](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p09-shop-order-confirmation.png)
 
 #### 10. Verify created licensee
-Go to _Manage » Licensees_ and locate created licensee by Licensee Number.
+Go to _Manage » Licensees_ and locate created licensee by _Licensee Number_.
 
 **Tip:** for your convenience you can filter licensees list by product number using _Filter By_ functionality.
 
 ![Figure p10](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n04-licensees-list.png)
 
 #### 11. Verify created license
-Go to _Manage » Licenses_ and filter all created licenses by Licenses Number using _Filter By_ functionality.
+Go to _Manage » Licenses_ and filter all created licenses by _Licenses Number_ using _Filter By_ functionality.
 ![Figure p11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/n05-licenses-list.png)
+
+Open License details. _FastSpringReference_ and _FastSpringProduct_ are defined as a reference to FastSping order.
+![Figure p11](https://raw.githubusercontent.com/Labs64/NetLicensingClient-FastSpring/master/images/p10-netlicensing-license-detail.png)
