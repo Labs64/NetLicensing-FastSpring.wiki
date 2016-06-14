@@ -1,4 +1,4 @@
 * [[NetLicensing / FastSpring integration|Home]]
   * [[NetLicensing setup|NetLicensing-setup]]
-  * [[One-time product setup|Setup-one-time-product]]
-  * [[Subscription product setup|Setup-subscription-product]]
+  * [[One-time product setup|One-time-product-setup]]
+  * [[Subscription product setup|Subscription-product-setup]]
